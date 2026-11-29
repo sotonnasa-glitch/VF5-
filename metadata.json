@@ -1,0 +1,6 @@
+{
+  "name": "راه‌بان — مدیریت ایستگاه و شبکه راه‌آهن",
+  "description": "بازی سه‌بعدی ایزومتریک مدیریت ایستگاه قطار، زمان‌بندی ورود و خروج، کنترل سوزن‌های ریل و سیگنال‌های قرمز و سبز راه‌آهن",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
